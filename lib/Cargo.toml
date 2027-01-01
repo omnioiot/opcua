@@ -53,7 +53,7 @@ lazy_static = "1.4.0"
 regex = "1.8"
 serde = "1.0"
 serde_derive = "1.0"
-serde_yaml = "0.9"
+serde_yaml = { package = "serde_yaml_ng", version = "0.10" }
 serde_json = "1.0"
 bytes = "1.4.0"
 url = "2.5.4"
